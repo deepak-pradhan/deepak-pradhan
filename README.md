@@ -3,8 +3,9 @@
 Senior full stack developer and data engineer in Charlotte, NC. I build agentic AI systems in Python, the
 data pipelines that feed them, and the checks that tell you whether their output can be trusted.
 
-Before that I spent 20+ years on data warehousing, ETL design and data quality in banking and utilities,
-including Wells Fargo and Bank of America.
+Before that I spent 20+ years in banking and utilities on the operations side of enterprise systems: ERP,
+integrations and automation, then data warehousing, ETL design and data quality, at companies including
+Wells Fargo, Bank of America and IBM/Xcel Energy.
 
 ## What I'm building
 
