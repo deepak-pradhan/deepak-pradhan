@@ -23,8 +23,8 @@ repositories. In short:
 - **LedgerLake.** The finance instance of OKDump. It validates bank, ledger and payment files (IBAN, BIC,
   LEI, ISO 4217 currency, locale-aware money parsing), flags anomalies such as duplicate payments and
   structuring, and scores its own precision and recall against generated ground truth.
-- **Lake and Phyto.** Lake is an earlier data lake framework and UI; Phyto is a drug discovery and
-  ethnobotany platform built on it. Both may move to the BlueLake approach, which has produced fewer
+- **Lake and Phyto.** Lake is an earlier data lake framework and UI; Phyto is a separate drug
+  discovery and ethnobotany platform. Both may move to the BlueLake approach, which has produced fewer
   errors so far.
 
 ### Evidence and claims
